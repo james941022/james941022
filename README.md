@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+[![SAO 100 Floors Player Card](https://waterdolphinkiller.github.io/sao-100-floors/cards/james941022.svg)](https://waterdolphinkiller.github.io/sao-100-floors/)
+
